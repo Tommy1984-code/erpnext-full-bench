@@ -1,0 +1,2 @@
+logs/worker.error.log filter=lfs diff=lfs merge=lfs -text
+env/lib/python3.12/site-packages/_maxminddb_geolite2/GeoLite2-City.mmdb filter=lfs diff=lfs merge=lfs -text

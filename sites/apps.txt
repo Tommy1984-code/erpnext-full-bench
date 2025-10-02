@@ -1,0 +1,4 @@
+frappe
+hrms
+print_designer
+erpnext

@@ -1,0 +1,48 @@
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+chromium/
+# Node
+node_modules/
+
+# Virtual env
+venv/
+.venv/
+
+# Logs & tmp
+*.log
+*.pid
+tmp/
+logs/
+
+# Assets built (can rebuild)
+assets/
+sites/*/public/assets/
+
+# Ignore backups and secrets
+sites/*/private/backups/
+sites/*/private/files/
+sites/*/site_config.json
+.env
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# IDE files
+*.idea/
+*.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Compiled static files
+sites/*/public/dist/
+
+# Npm/Yarn lock files (optional if you want to track them)
+# package-lock.json
+# yarn.lock
+
+# ERPNext/Frappe generated files
+sites/*/logs/
+
